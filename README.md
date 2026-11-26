@@ -36,6 +36,15 @@ See [build instructions](Documentation/BuildInstructionsLadybird.md) for informa
 
 Ladybird runs on Linux, macOS, Windows (with WSL2), and many other \*Nixes.
 
+## Windows builds
+
+A pre-built Windows x64 portable version of Ladybird 2026.47.7 is available:
+
+[Download Ladybird 2026.47.7 for Windows x64](https://github.com/dmitrymaxs/ladybird/releases/tag/2026.47.7)
+
+This is an unofficial binary build, independently built and tested from the official Ladybird 2026.47.7 source tag. It is not an official binary release from the Ladybird project.
+
+To run the browser, extract the ZIP archive and launch `bin\Ladybird.exe`.
 ## How do I read the documentation?
 
 Code-related documentation can be found in the [documentation](Documentation/) folder.
